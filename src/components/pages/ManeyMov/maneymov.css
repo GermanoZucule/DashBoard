@@ -1,0 +1,108 @@
+.maneymov {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  gap: 20px;
+  position: relative;
+  overflow-y: auto;
+}
+.patrimon {
+  font-size: 1rem;
+  position: absolute;
+  top: -14px;
+  right: 0px;
+  /* background: rgb(46, 201, 221); */
+  padding: 10px;
+  border-radius: 18px;
+  color: #000000;
+}
+.cards-states {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+.cards-states h3 {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+}
+
+.cards-states div {
+  width: 50%;
+  height: 200px;
+  padding: 20px 40px;
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 20px;
+  border-radius: 19px;
+}
+.cards-states .usd {
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.graphic-states {
+  width: 100%;
+  height: auto;
+  background: #fff;
+  gap: 20px;
+  border-radius: 19px;
+}
+
+.graphic-states .primeiro {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 20px;
+
+  /* flex-wrap: wrap; */
+  gap: 20px;
+}
+/* .graphic-states .primeiro div canvas {
+  width: 100% !important; */
+/* height: 250px !important; */
+/* background-color: #32af00; */
+/* } */
+.graphic-states .primeiro div {
+  width: 100%;
+  height: auto;
+  /* background: #fff; */
+  box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.116);
+  border-radius: 18px;
+  padding: 20px;
+}
+
+/*  */
+.active-atection,
+.passive-atection {
+  width: 100%;
+  background: #fff;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20x;
+  border-radius: 10px;
+}
+.active-atection .table,
+.passive-atection .table {
+  width: 100%;
+  padding: 10px 15px;
+}
+.active-atection table,
+.passive-atection table {
+  width: 100%;
+  text-align: left;
+  background: rgb(236, 236, 236);
+  padding: 20px;
+  border-radius: 18px;
+}
+.maneymov table td {
+  width: 20%;
+}

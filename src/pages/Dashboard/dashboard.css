@@ -1,0 +1,135 @@
+.dashboard {
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  gap: 10px;
+  padding: 20px;
+  /* position: relative; */
+  position: fixed;
+  top: 0px;
+}
+
+.userinfo-and-navigate {
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+
+  border-radius: 18px;
+  padding: 20px;
+  background: rgb(1, 64, 199);
+  color: #fefe;
+}
+
+.userinfo-and-navigate h1 {
+  font-weight: 800;
+  /* text-align: center; */
+}
+.userinfo-and-navigate .userinfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+
+.userinfo-and-navigate .userinfo h2 {
+  font-size: 1rem;
+}
+.userinfo-and-navigate .userinfo img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+
+.userinfo-and-navigate .navigate {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: rgb(1, 51, 160);
+  padding: 30px 20px;
+  border-radius: 10px;
+}
+
+.userinfo-and-navigate .navigate a {
+  color: rgba(209, 208, 209, 0.933);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.loged-email {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 5px;
+  /* align-items: flex-end; */
+  padding: 5px;
+  margin-top: -20px;
+
+  overflow: hidden;
+}
+
+.loged-email img {
+  width: 10%;
+  height: 10%;
+  /* background: rgb(1, 58, 180); */
+  border-radius: 50%;
+  background-size: cover;
+  background-position: center;
+}
+.loged-email h3 {
+  font-size: 0.7rem;
+  background: rgb(1, 58, 180);
+  border-radius: 8px;
+  padding: 5px 10px;
+}
+
+.logout {
+  background: transparent;
+  color: #fefe;
+  font-size: 0.7rem;
+  margin-top: -30px;
+}
+/* Paginas */
+.pages {
+  flex-grow: 1;
+  height: auto;
+  color: black;
+  padding: 40px;
+  border-radius: 18px;
+  background-color: rgba(228, 228, 228, 0.933);
+  overflow: auto;
+
+  display: flex;
+  /* justify-content: center; */
+  /* align-items: center; */
+}
+.query {
+  display: none;
+}
+
+@media (max-width: 970px) {
+  .dashboard {
+    display: none;
+  }
+  .query {
+    width: 100%;
+    height: 100dvh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 20px;
+    color: black;
+    padding: 40px;
+    /* background: rgba(226, 226, 226, 0.808); */
+  }
+  .query h1 {
+    text-align: center;
+    font-size: 2rem;
+  }
+  .query h2 {
+    text-align: center;
+  }
+}

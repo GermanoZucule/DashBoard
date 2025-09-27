@@ -1,0 +1,99 @@
+.registry-mov {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.formulary {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  padding: 20px;
+  gap: 20px;
+  border-radius: 18px;
+}
+.formulary .inputs {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+}
+.formulary .inputs .category {
+  width: 20%;
+}
+.formulary label {
+  font-weight: 600;
+}
+.formulary input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  border: none;
+  background: rgb(197, 197, 197);
+  font-weight: 600;
+}
+
+.formulary select {
+  width: 70%;
+  padding: 10px;
+  border-radius: 10px;
+  font-weight: 700;
+}
+.style-positions {
+  width: 100%;
+  display: flex;
+}
+.formulary .last-select {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+}
+.formulary .last-select div {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.formulary .last-select select {
+  width: fit-content;
+  height: fit-content;
+  padding: 0 5px;
+  border-radius: 5px;
+}
+.formulary .button-submit {
+  width: 50%;
+  display: flex;
+  justify-content: end;
+}
+.formulary .button-submit button {
+  color: #fefefe;
+}
+
+/* Tabela */
+.list-previw {
+  width: 100%;
+  padding: 40px;
+  background: #fff;
+  /* border-radius: 18px; */
+}
+
+.list-previw table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.list-previw table td {
+  padding: 5px 0;
+}
+.list-previw table tr {
+  /* border-bottom: 1px solid rgb(218, 218, 218); */
+}
+
+/* :disabled */
+.desibled {
+  color: aqua;
+}

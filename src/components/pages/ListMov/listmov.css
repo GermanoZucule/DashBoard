@@ -1,0 +1,30 @@
+.list-mov {
+  width: 100%;
+  height: 100dvh;
+  max-height: 480px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.list-view {
+  width: 100%;
+  padding: 40px;
+  background: #fff;
+  border-radius: 18px;
+  overflow: auto;
+}
+
+.list-mov table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+.list-mov table td {
+  padding: 5px 0;
+}
+.list-mov table th {
+  border-bottom: 1px solid rgb(218, 218, 218);
+  padding: 0 0 10px 0;
+}

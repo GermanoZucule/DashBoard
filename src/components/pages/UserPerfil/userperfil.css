@@ -1,0 +1,115 @@
+.perfil-de-usuario {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  /* justify-content: center; */
+  align-items: center;
+  gap: 40px;
+}
+
+.perfil-de-usuario .info-div {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 10px;
+}
+
+.perfil-de-usuario .info-div img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  border: 2px solid rgb(255, 255, 255);
+  background-position: center;
+  background-size: cover;
+
+  /* border: 1px solid black; */
+}
+
+.perfil-de-usuario .info-div .user-name-edit {
+  /* padding: 5px 20px; */
+  width: 400px;
+  height: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.user-name {
+  padding: 0 10px 0 10px;
+  width: 300px;
+  font-size: 2.5em;
+  line-height: 1.1;
+  font-weight: 700;
+  border-radius: 19px;
+  border: none;
+  background-color: rgba(228, 228, 228, 0.933);
+  outline: none;
+  text-align: center;
+}
+.edit {
+  width: 30px;
+  height: 30px;
+  padding: 5px;
+}
+.plus-info {
+  width: 100%;
+  display: flex;
+  gap: 20px;
+  justify-content: space-around;
+}
+
+.plus-info div {
+  background: #fff;
+  width: 250px;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 700;
+  cursor: pointer;
+
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  gap: 10px;
+  transition: all 500ms;
+}
+
+.plus-info div:hover {
+  background: rgb(197, 197, 197);
+}
+
+.perfil-de-usuario .info-div .edit:hover {
+  background-color: rgba(214, 214, 214, 0.933);
+  zoom: 1.1;
+  border-radius: 10px;
+}
+.perfil-de-usuario .info-div div {
+  position: relative;
+  width: 150px;
+  height: 150px;
+}
+.perfil-de-usuario .label-edit {
+  position: absolute;
+  bottom: 0;
+  right: 10px;
+
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: rgb(241, 241, 241);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid rgb(255, 255, 255);
+  cursor: pointer;
+}
+.perfil-de-usuario .info-div label .edit-img {
+  transition: 500ms all;
+}
+.perfil-de-usuario .info-div label .edit-img:hover {
+  zoom: 1.1;
+}
+
+.perfil-de-usuario .info-div input[type='file'] {
+  display: none;
+}
